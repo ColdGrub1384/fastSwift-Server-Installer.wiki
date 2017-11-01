@@ -12,5 +12,5 @@ text(_ text_:String, withAttributes attributes:[FFTextAttributes]) is a static f
     } 
 ```
 ```swift
-let _ = text(_ text_:String(), withAttributes attributes:[FFTextAttributes]())
+let _ = FFKit.text(_ text_:String(), withAttributes attributes:[FFTextAttributes]())
 ```
