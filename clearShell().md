@@ -7,5 +7,5 @@ clearShell() is a static function of FFKit that prints "Program output", when "P
 ```
 
 ```swift
-clearShell()
+FFKit.clearShell()
 ```
