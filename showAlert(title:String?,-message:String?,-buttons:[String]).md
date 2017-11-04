@@ -3,35 +3,35 @@ Buttons are strings, so when an alert is shown and a readLine is called, the ale
 
 ```swift
     static func showAlert(title:String?, message:String?, buttons:[String]) {
-        if buttons.count == 0 {
+	if buttons.count == 0 {
 	    return print("Error: No buttons for alert!")
 	}
 
-	var alert = "&lt;showAlert&gt;"
+	var alert = "<showAlert>"
 	if title != nil {
-	    alert += "&lt;title&gt;\(title!)&lt;/title&gt;"
+	    alert += "<title>\(title!)</title>"
 	}
 
 	if message != nil {
-	    alert += "&lt;message&gt;\(message!)&lt;/message&gt;"
+	    alert += "<message>\(message!)</message>"
 	}
 		
-	alert += "&lt;buttons&gt;"
+	alert += "<buttons>"
 	
 	var index = 0
 	for button in buttons {
-  	    alert += button
+	    alert += button
 	    if buttons.count > index+1 {
-		alert += "&lt;bt&gt;"
+	        alert += "<bt>;"
 	    }
 
-		index += 1
-	    }
-
-	    alert += "&lt;/buttons&gt;&lt;/showAlert&gt;"
+	    index += 1
+	}
+ 
+	alert += "</buttons></showAlert>"
 
 	return print(alert)
-    } 
+    }
 ```
 
 ```swift
